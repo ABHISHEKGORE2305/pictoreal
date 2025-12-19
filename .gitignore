@@ -1,0 +1,28 @@
+# General
+.DS_Store
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+dist/
+build/
+coverage/
+
+# Mobile
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+/android/local.properties
+/ios/Pods/
+
+# Python (if applicable)
+__pycache__/
+*.py[cod]
+venv/
+env/
